@@ -1,0 +1,21 @@
+; Template for firmware/private_config.ini — copy this file to private_config.ini
+; and fill in the real credentials. private_config.ini is gitignored; this
+; template is committed.
+;
+;   cp firmware/private_config.ini.template firmware/private_config.ini
+;
+; Empty build_flags is fine for a servo-only build (ENABLE_NETWORKING=0).
+; WiFi/MQTT defines are required once networking is enabled.
+;
+; Backslash-quote the string values — PlatformIO's INI parser must pass literal
+; quote chars through to the C preprocessor.
+
+[private_config]
+build_flags =
+;   -DWIFI_SSID=\"YourSSID\"
+;   -DWIFI_PASSWORD=\"YourPassword\"
+;   -DMQTT_HOST=\"192.168.1.42\"
+;   -DMQTT_PORT=1883
+;   -DMQTT_USER=\"mqtt_user\"
+;   -DMQTT_PASSWORD=\"mqtt_password\"
+;   -DMQTT_CLIENT_ID=\"bell_driver_esp32\"

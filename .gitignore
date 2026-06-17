@@ -1,0 +1,18 @@
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+
+# Secrets (PlatformIO build_flags injection)
+firmware/private_config.ini
+
+# External impls — not part of this repo, kept locally as reference only
+similar-project-reference/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+.venv/
